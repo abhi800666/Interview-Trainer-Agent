@@ -1,0 +1,22 @@
+[
+  {
+    "category": "Cloud",
+    "question": "What is Cloud Computing?"
+  },
+  {
+    "category": "DevOps",
+    "question": "Explain CI/CD Pipeline."
+  },
+  {
+    "category": "Docker",
+    "question": "What is Docker and why is it used?"
+  },
+  {
+    "category": "Kubernetes",
+    "question": "What is Kubernetes?"
+  },
+  {
+    "category": "Linux",
+    "question": "What are Linux permissions?"
+  }
+]

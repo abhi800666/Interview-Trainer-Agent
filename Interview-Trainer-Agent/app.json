@@ -1,0 +1,7 @@
+{
+"name": "Interview Trainer Agent",
+"description": "AI-powered Interview Trainer Agent using IBM Granite and LangFlow",
+"version": "1.0.0",
+"framework": "Streamlit",
+"model": "Granite-4.0-8B-Instruct"
+}

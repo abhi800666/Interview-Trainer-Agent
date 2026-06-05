@@ -1,0 +1,31 @@
+{
+  "workflow": [
+    {
+      "component": "Chat Input"
+    },
+    {
+      "component": "Resume Analysis Agent"
+    },
+    {
+      "component": "RAG Retrieval"
+    },
+    {
+      "component": "Question Generator Agent"
+    },
+    {
+      "component": "IBM Granite Model"
+    },
+    {
+      "component": "Mock Interview Agent"
+    },
+    {
+      "component": "Feedback Agent"
+    },
+    {
+      "component": "Career Guidance Agent"
+    },
+    {
+      "component": "Chat Output"
+    }
+  ]
+}

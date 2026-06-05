@@ -1,0 +1,11 @@
+streamlit
+langchain
+langflow
+chromadb
+faiss-cpu
+sentence-transformers
+pandas
+numpy
+ibm-watsonx-ai
+pypdf
+python-dotenv
